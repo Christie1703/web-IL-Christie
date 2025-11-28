@@ -1,0 +1,168 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f8c4;
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(131, 218, 131); /* fallback color */
+    background-image: url("pohon.jpg");
+    background-position: center;
+    background-size: cover;      /* cover whole viewport */
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* optional: keeps image fixed on scroll */
+}
+
+.gambar{
+    width: 100%;
+    height: 200px;
+}
+
+ul li {
+    float: none !important;
+    display: inline-block;
+}
+
+li a, .dropbtn {
+    display: inline-block;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 20px;
+    white-space: nowrap; }
+
+li a:hover, .dropdown:hover .dropbtn {
+    background-color: hsl(115, 100%, 87%);
+}
+
+
+li.dropdown {
+    position: relative;
+}
+
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f8c4;
+    min-width: 150px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+
+.dropdown-content a {
+    color: rgba(249, 85, 118, 0.849);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+.dropdown-content a:hover {
+    background-color: rgb(22, 94, 54);
+    color: rgb(248, 255, 105);
+    font-size: 22px;}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+body { margin: 0; }
+
+img.gambar {
+    width: 100%;
+    height: 300px;
+}
+
+
+.column {
+    padding: 20px;
+    background-image: url(175377.jpg);
+}
+
+
+.content-box {
+    background-color: rgba(255, 200, 200, 0.933); 
+    padding: 10px 20px;
+    width: 800px;
+    margin: 0 auto;
+    border-radius: 10px;
+    text-align: center; 
+}
+
+p.paragrafmain {
+    text-align: left;
+    font-size: 20px;
+    font-family: "verily";
+    margin: 0; 
+}
+
+
+h2.judulmain {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 30px;
+    font-family: "karina";
+}
+
+
+h1.judul {
+    text-align: center;
+    background-color: rgb(48, 151, 77);
+    padding: 20px;
+    color: rgb(247, 249, 250);
+    margin: 0;
+    font-family: "water";
+    font-size: 40px;
+}
+
+li.dropdown, li.home, li.tentang, .dropdown-content {
+    font-family: "retro";
+}
+
+.logo{
+    height: 250px;
+}
+.logo:hover {
+    transform: scale(1.5);
+}
+
+.iklim{height:250px}
+.iklim:hover {
+    transform: scale(1.1);
+}
+
+.content-box {
+    gap: 15px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; 
+}
+.content-box:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25); 
+    cursor: pointer;
+}
+.satu{
+    height: 200px;
+}
+.satu:hover {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25); 
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.ini{
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 30px;
+    font-family: "karina";
+}

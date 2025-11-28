@@ -1,0 +1,216 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f8c4;
+    text-align: center;
+}
+
+ul li {
+    float: none !important;
+    display: inline-block;
+}
+
+li a, .dropbtn {
+    display: inline-block;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 20px;
+    white-space: nowrap; }
+
+li a:hover, .dropdown:hover .dropbtn {
+    background-color: hsl(115, 100%, 87%);
+}
+
+
+li.dropdown {
+    position: relative;
+}
+
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f8c4;
+    min-width: 150px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+
+.dropdown-content a {
+    color: rgba(249, 85, 118, 0.849);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+.dropdown-content a:hover {
+    background-color: rgb(22, 94, 54);
+    color: rgb(248, 255, 105);
+    font-size: 22px;}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+body { margin: 0; }
+
+
+h1.judul {
+    text-align: center;
+    background-color: rgb(48, 151, 77);
+    padding: 20px;
+    color: rgb(247, 249, 250);
+    margin: 0;
+    font-family: "water";
+    font-size: 40px;
+}
+
+body{
+    background-color: rgb(131, 218, 131);
+}
+.kotak {
+    background-color: rgb(0, 136, 181); 
+    padding: 10px 20px;
+    width: auto;
+    margin: 0 auto;
+    border-radius: 10px;
+    text-align: center; 
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin: 10px;
+    color: white;
+}
+
+.kotak img{
+    width: 200px;
+}
+.kotak2,
+.kotak3,
+.kotak4 {
+    background-color:rgb(197, 102, 0); 
+    padding: 10px 20px;
+    width: 350px;
+    margin: 0 auto;
+    border-radius: 10px;
+    text-align: center; 
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin: 10px;
+}
+
+.that{
+    border-radius: 10px;
+}
+
+.kotak2 h2,
+.kotak3 h2,
+.kotak4 h2 {
+    color: rgb(255, 254, 166);
+}
+
+.kotak2,
+.kotak3,
+.kotak4{
+    box-sizing: border-box;
+    color:white;
+}
+.kotak2:hover,
+.kotak3:hover,
+.kotak4:hover {
+    background-color:rgb(197, 102, 0); 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); 
+    transform: scale(1.05); 
+    transition: all 0.3s ease;
+}
+.kotak3 h2,
+.kotak3 p,
+.kotak3 ul,
+.kotak3 ol {
+    background: transparent;
+}
+
+.kotak4 h2,
+.kotak4 p,
+.kotak4 ul,
+.kotak4 ol {
+    background: transparent;
+}
+
+.kotak5 h2,
+.kotak5 p,
+.kotak5 ul,
+.kotak5 ol {
+    background: transparent;
+}
+.sampingan{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; 
+    gap: 5px; 
+    margin: 10px auto;
+}
+
+.contoh{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 5px; 
+    margin: 10px auto;
+}
+h2.judul{
+   text-align: left;
+   height: 23px;
+   margin: 10px;
+   background-color: rgba(255, 253, 134, 0.856);
+   color: rgb(19, 71, 39);
+}
+
+.kotak5 {
+    background-color: rgba(255, 229, 144, 0.856); 
+    padding: 10px 20px;
+    width: 800px;
+    margin: 10px ;
+    border-radius: 10px;
+    text-align: left; 
+    color: black;
+    margin-bottom: 10px;
+}
+
+.kotak6 {
+    background-color: rgba(255, 229, 144, 0.856); 
+    padding: 10px 20px;
+    width: 800px;
+    margin: 10px ;
+    border-radius: 10px;
+    text-align: left; 
+    color: black;
+    margin-bottom: 10px;
+}
+
+.that{
+    width:350px;
+    margin:10px;
+    border-radius: 10px;
+}
+
+.gambar{
+    width: 100%;
+    border-radius: 10px;
+}   
+
+body {
+    margin: 0;
+    background-color: rgb(131, 218, 131); 
+    background-image: url("jelek.jpg");
+    background-position: center;
+    background-size: cover;    
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+}

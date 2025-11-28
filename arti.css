@@ -1,0 +1,209 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f8c4;
+    text-align: center;
+}
+
+ul li {
+    float: none !important;
+    display: inline-block;
+}
+
+li a, .dropbtn {
+    display: inline-block;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 20px;
+    white-space: nowrap; }
+
+li a:hover, .dropdown:hover .dropbtn {
+    background-color: hsl(115, 100%, 87%);
+}
+
+
+li.dropdown {
+    position: relative;
+}
+
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f8c4;
+    min-width: 150px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+
+.dropdown-content a {
+    color: rgba(249, 85, 118, 0.849);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+.dropdown-content a:hover {
+    background-color: rgb(22, 94, 54);
+    color: rgb(248, 255, 105);
+    font-size: 22px;}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+body { margin: 0; }
+
+
+h1.judul {
+    text-align: center;
+    background-color: rgb(48, 151, 77);
+    padding: 20px;
+    color: rgb(247, 249, 250);
+    margin: 0;
+    font-family: "water";
+    font-size: 40px;
+}
+
+body{
+    background-color: rgb(131, 218, 131);
+}
+h2.judul{
+   text-align: center;
+   background-color: seagreen;
+   color: white;
+}
+
+.content-box {
+background-color: rgba(255, 200, 200, 0.933); 
+    padding: 10px 20px;
+    width: 48%; 
+    
+    margin: 10px; 
+    
+    border-radius: 10px;
+    text-align: justify; 
+    height:495px
+}
+
+.content-box:hover{
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+    transform: scale(1.03);
+}
+.ini{
+    height:200px
+}
+.content-box2 {
+  background-color: rgba(207, 200, 255, 0.933); 
+    padding: 10px 20px;
+    width: 48%; 
+    margin: 10px;
+    border-radius: 10px;
+    text-align: justify;
+    min-height: 495px;
+}
+.content-box2:hover{
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+    transform: scale(1.03);
+}
+.this{
+    height:200px
+}
+
+.content-box,
+.content-box2,
+.content-box3,
+.content-box4,
+.content-box5 {
+    box-sizing: border-box;
+}
+
+.gambar{
+    width: 100%;
+    border-radius: 10px;
+}   
+.sampingan {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; 
+    gap: 5px; 
+    margin: 10px auto;
+}
+
+.content-box3 {
+  background-color: rgba(200, 237, 255, 0.933); 
+    padding: 10px 20px;
+    width: 48%; 
+    margin: 10px;
+    border-radius: 10px;
+    text-align: justify;
+    min-height: 495px;
+}
+
+.content-box4{
+  background-color: rgba(255, 235, 200, 0.933); 
+    padding: 10px 20px;
+    width: 48%; 
+    margin: 10px;
+    border-radius: 10px;
+    text-align: justify;
+    min-height: 495px;
+}
+
+.content-box5{
+  background-color: rgba(204, 255, 200, 0.933); 
+    padding: 10px 20px;
+    width: 48%; 
+    margin: 10px;
+    border-radius: 10px;
+    text-align: justify;
+    min-height: 495px;
+}
+
+.content-box4:hover{
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+    transform: scale(1.03);
+}
+.content-box3:hover{
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+    transform: scale(1.03);
+}
+
+.content-box4 img{
+    border-radius: 10px;
+}
+.content-box3 img{
+    border-radius: 10px;
+}
+.content-box2 img{
+    border-radius: 10px;
+}
+.content-box img{
+    border-radius: 10px;
+}
+
+.that{
+    height: 200px;
+}
+
+.there{
+    height: 200px;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(131, 218, 131); 
+    background-image: url("ini.jpg");
+    background-position: center;
+    background-size: cover;    
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+}
+
